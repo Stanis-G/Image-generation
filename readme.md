@@ -1,0 +1,1 @@
+This repo aims to train unconditioned image generation model based on diffusion architecture.
